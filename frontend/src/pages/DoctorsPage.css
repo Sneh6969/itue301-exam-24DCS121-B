@@ -1,0 +1,46 @@
+.state-message {
+  padding: 1rem 0;
+  color: var(--color-text-muted);
+  font-size: 0.98rem;
+}
+
+.state-error {
+  color: var(--color-cancelled-text);
+}
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.doctor-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.doctor-specialisation {
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.availability-badge {
+  align-self: flex-start;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.availability-yes {
+  background-color: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+
+.availability-no {
+  background-color: var(--color-cancelled-bg);
+  color: var(--color-cancelled-text);
+}

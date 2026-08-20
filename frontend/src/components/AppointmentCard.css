@@ -1,0 +1,62 @@
+.appointment-card {
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.appointment-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.appointment-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.2rem;
+}
+
+.appointment-card-header h4 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.appointment-card-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.appointment-card-label {
+  color: var(--color-text-muted);
+}
+
+.appointment-card-value {
+  font-weight: 500;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-confirmed {
+  background-color: var(--color-success-bg);
+  color: var(--color-success-text);
+}
+
+.status-pending {
+  background-color: var(--color-pending-bg);
+  color: var(--color-pending-text);
+}
+
+.status-cancelled {
+  background-color: var(--color-cancelled-bg);
+  color: var(--color-cancelled-text);
+}
